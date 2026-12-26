@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/banner_name.png" alt="hi, i'm lesly!" width="100%" />
-</p>About me
-I'm a computer science student who fell in love with coding. After tinkering with a cyberdeck, I got into soldering and making PCBs. I love seeing my code turn into something small I can hold and call my own.
+</p>
+I'm a computer science student who wants to go into software development. After tinkering with a cyberdeck, I got into soldering and making PCBs. I love seeing my code turn into something small I can hold and call my own.
 
 Right now, I'm building a mini cyberdeck to help me stop doomscrolling. I'm designing its 3D-printed case and working on the apps.
 
